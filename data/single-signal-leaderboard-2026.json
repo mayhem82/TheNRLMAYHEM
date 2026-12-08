@@ -1,8 +1,8 @@
 {
   "schema_version": "SINGLE-SIGNAL-1.0.0",
-  "snapshot": "SINGLE-SIGNAL-LEADERBOARD-2026-12-01T08:31:37.284Z",
-  "generated_at": "2026-12-01T08:31:37.284Z",
-  "source_snapshot": "SEASON-CANONICAL-2026-LIFECYCLE-20261130221340",
+  "snapshot": "SINGLE-SIGNAL-LEADERBOARD-2026-12-08T06:05:46.773Z",
+  "generated_at": "2026-12-08T06:05:46.773Z",
+  "source_snapshot": "SEASON-CANONICAL-2026-LIFECYCLE-20261207210306",
   "signals": [
     {
       "signal_id": "PREMATCH_POINT_DIFFERENTIAL",
