@@ -1,7 +1,7 @@
 {
   "schema_version": "SINGLE-SIGNAL-1.0.0",
-  "snapshot": "SINGLE-SIGNAL-FALSIFICATION-2026-12-08T06:05:46.773Z",
-  "generated_at": "2026-12-08T06:05:46.773Z",
+  "snapshot": "SINGLE-SIGNAL-FALSIFICATION-2026-12-15T13:56:18.049Z",
+  "generated_at": "2026-12-15T13:56:18.049Z",
   "status": "ACTIVE",
   "tests": [
     {
