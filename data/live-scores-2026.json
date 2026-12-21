@@ -1,10 +1,10 @@
 {
-  "snapshot_id": "LIVE-SCORES-2026-R27-20261221034028",
+  "snapshot_id": "LIVE-SCORES-2026-R27-20261221111047",
   "season": 2026,
   "competition": "NRL Telstra Premiership",
   "round": 27,
   "timezone": "Australia/Sydney",
-  "captured_at": "2026-12-21T03:40:28.256Z",
+  "captured_at": "2026-12-21T11:10:47.527Z",
   "refresh_target_seconds": 300,
   "stale_after_seconds": 600,
   "source": {
@@ -12,7 +12,7 @@
     "source_class": "OFFICIAL_PRIMARY",
     "source_url": "https://www.nrl.com/draw/data?competition=111&round=27&season=2026",
     "acquisition_state": "CAPTURED",
-    "content_hash": "sha256:523210f9f6a1e3ac1d0a0579e12ffdc452266c732bb49d80d2069a16e36a31fb"
+    "content_hash": "sha256:55b430285d8956d14bb9327e707ba21958c03bb2eafcd414d1fa8fcc64f2a3ae"
   },
   "integrity": {
     "canonical_result_store": "data/season-canonical-2026.json",
@@ -39,7 +39,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/bulldogs-v-broncos/",
       "mayhem": null
     },
@@ -62,7 +62,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/titans-v-dolphins/",
       "mayhem": null
     },
@@ -85,7 +85,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/rabbitohs-v-roosters/",
       "mayhem": null
     },
@@ -108,7 +108,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/warriors-v-sea-eagles/",
       "mayhem": null
     },
@@ -131,7 +131,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/cowboys-v-raiders/",
       "mayhem": null
     },
@@ -154,7 +154,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/sharks-v-storm/",
       "mayhem": null
     },
@@ -177,7 +177,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/dragons-v-eels/",
       "mayhem": {
         "selection": "Eels",
@@ -204,7 +204,7 @@
       },
       "disciplinary_events": [],
       "event_source_state": "NO_MATCHING_EVENTS_FOUND",
-      "last_verified_at": "2026-12-21T03:40:28.256Z",
+      "last_verified_at": "2026-12-21T11:10:47.527Z",
       "match_centre_url": "https://www.nrl.com/draw/nrl-premiership/2026/round-27/panthers-v-wests-tigers/",
       "mayhem": {
         "selection": "Panthers",
